@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZAIKA Restaurant Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #ffffff;
+            color: #000000;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #000000;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 0;
+            border-bottom: 2px solid #000000;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: normal;
+            letter-spacing: 3px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            font-size: 1rem;
+            font-style: italic;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            font-weight: normal;
+            margin: 40px 0 15px 0;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #000000;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        td {
+            padding: 12px 0;
+            border-bottom: 1px solid #eeeeee;
+            font-size: 1rem;
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        .item-name {
+            width: 70%;
+        }
+
+        .price {
+            text-align: right;
+            font-weight: bold;
+            width: 30%;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 0;
+            border-top: 1px solid #000000;
+            margin-top: 40px;
+            font-size: 0.9rem;
+            color: #666666;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            .container {
+                padding: 20px 15px;
+            }
+
+            td {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ZAIKA</h1>
+        <p>Authentic Indian Cuisine</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Starters / Appetizers</h2>
+        <table>
+            <tr><td class="item-name">Paneer Tikka</td><td class="price">₹250</td></tr>
+            <tr><td class="item-name">Chicken Tikka</td><td class="price">₹300</td></tr>
+            <tr><td class="item-name">Fish Fry</td><td class="price">₹280</td></tr>
+            <tr><td class="item-name">Veg Pakora</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Onion Bhaji</td><td class="price">₹130</td></tr>
+            <tr><td class="item-name">Aloo Tikki Chaat</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Seekh Kebab</td><td class="price">₹260</td></tr>
+            <tr><td class="item-name">Samosa (2 pcs)</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Hara Bhara Kebab</td><td class="price">₹200</td></tr>
+            <tr><td class="item-name">Corn Cheese Balls</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Mushroom Pepper Fry</td><td class="price">₹230</td></tr>
+            <tr><td class="item-name">Tandoori Mushroom</td><td class="price">₹240</td></tr>
+        </table>
+
+        <h2>Soups</h2>
+        <table>
+            <tr><td class="item-name">Tomato Soup</td><td class="price">₹120</td></tr>
+            <tr><td class="item-name">Sweet Corn Soup</td><td class="price">₹140</td></tr>
+            <tr><td class="item-name">Hot & Sour Soup</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Chicken Clear Soup</td><td class="price">₹160</td></tr>
+            <tr><td class="item-name">Mulligatawny Soup</td><td class="price">₹170</td></tr>
+        </table>
+
+        <h2>Salads</h2>
+        <table>
+            <tr><td class="item-name">Green Salad</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Kachumber Salad</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Sprouted Moong Salad</td><td class="price">₹110</td></tr>
+            <tr><td class="item-name">Chicken Salad</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Paneer Tikka Salad</td><td class="price">₹160</td></tr>
+        </table>
+
+        <h2>Tandoori Specialties</h2>
+        <table>
+            <tr><td class="item-name">Tandoori Chicken</td><td class="price">₹320</td></tr>
+            <tr><td class="item-name">Chicken Malai Tikka</td><td class="price">₹350</td></tr>
+            <tr><td class="item-name">Paneer Seekh Kebab</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Lamb Chops</td><td class="price">₹400</td></tr>
+            <tr><td class="item-name">Tandoori Prawns</td><td class="price">₹360</td></tr>
+            <tr><td class="item-name">Afghani Chicken</td><td class="price">₹340</td></tr>
+        </table>
+
+        <h2>Vegetarian Main Course</h2>
+        <table>
+            <tr><td class="item-name">Paneer Butter Masala</td><td class="price">₹280</td></tr>
+            <tr><td class="item-name">Matar Paneer</td><td class="price">₹240</td></tr>
+            <tr><td class="item-name">Kadai Paneer</td><td class="price">₹260</td></tr>
+            <tr><td class="item-name">Palak Paneer</td><td class="price">₹250</td></tr>
+            <tr><td class="item-name">Dal Tadka</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Dal Makhani</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Chana Masala</td><td class="price">₹200</td></tr>
+            <tr><td class="item-name">Aloo Gobi</td><td class="price">₹190</td></tr>
+            <tr><td class="item-name">Baingan Bharta</td><td class="price">₹200</td></tr>
+            <tr><td class="item-name">Mixed Vegetable Curry</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Malai Kofta</td><td class="price">₹250</td></tr>
+            <tr><td class="item-name">Navratan Korma</td><td class="price">₹240</td></tr>
+        </table>
+
+        <h2>Non-Vegetarian Main Course</h2>
+        <table>
+            <tr><td class="item-name">Butter Chicken</td><td class="price">₹320</td></tr>
+            <tr><td class="item-name">Chicken Curry</td><td class="price">₹280</td></tr>
+            <tr><td class="item-name">Mutton Rogan Josh</td><td class="price">₹350</td></tr>
+            <tr><td class="item-name">Fish Curry</td><td class="price">₹300</td></tr>
+            <tr><td class="item-name">Prawn Masala</td><td class="price">₹340</td></tr>
+            <tr><td class="item-name">Chicken Do Pyaza</td><td class="price">₹300</td></tr>
+            <tr><td class="item-name">Keema Matar</td><td class="price">₹310</td></tr>
+            <tr><td class="item-name">Egg Curry</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Afghani Lamb</td><td class="price">₹380</td></tr>
+        </table>
+
+        <h2>Regional Specialties</h2>
+        <table>
+            <tr><td class="item-name">Hyderabadi Biryani</td><td class="price">₹320</td></tr>
+            <tr><td class="item-name">Goan Fish Curry</td><td class="price">₹300</td></tr>
+            <tr><td class="item-name">Kerala Beef Fry</td><td class="price">₹340</td></tr>
+            <tr><td class="item-name">Bengali Fish Curry</td><td class="price">₹290</td></tr>
+            <tr><td class="item-name">Rajasthani Laal Maas</td><td class="price">₹360</td></tr>
+            <tr><td class="item-name">Maharashtrian Pithla Bhakri</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Punjabi Chole Bhature</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Awadhi Korma</td><td class="price">₹330</td></tr>
+        </table>
+
+        <h2>Thali Combos</h2>
+        <table>
+            <tr><td class="item-name">Vegetarian Thali</td><td class="price">₹250</td></tr>
+            <tr><td class="item-name">Non-Vegetarian Thali</td><td class="price">₹320</td></tr>
+            <tr><td class="item-name">South Indian Thali</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Special Royal Thali</td><td class="price">₹450</td></tr>
+            <tr><td class="item-name">Jain Thali</td><td class="price">₹260</td></tr>
+        </table>
+
+        <h2>Breads</h2>
+        <table>
+            <tr><td class="item-name">Naan – Plain</td><td class="price">₹35</td></tr>
+            <tr><td class="item-name">Naan – Butter</td><td class="price">₹40</td></tr>
+            <tr><td class="item-name">Naan – Garlic</td><td class="price">₹50</td></tr>
+            <tr><td class="item-name">Tandoori Roti</td><td class="price">₹30</td></tr>
+            <tr><td class="item-name">Paratha – Aloo</td><td class="price">₹50</td></tr>
+            <tr><td class="item-name">Paratha – Gobi</td><td class="price">₹55</td></tr>
+            <tr><td class="item-name">Paratha – Methi</td><td class="price">₹50</td></tr>
+            <tr><td class="item-name">Poori (4 pcs)</td><td class="price">₹60</td></tr>
+            <tr><td class="item-name">Missi Roti</td><td class="price">₹40</td></tr>
+            <tr><td class="item-name">Laccha Paratha</td><td class="price">₹55</td></tr>
+        </table>
+
+        <h2>Rice & Biryani</h2>
+        <table>
+            <tr><td class="item-name">Plain Steamed Rice</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Jeera Rice</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Vegetable Pulao</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Chicken Biryani</td><td class="price">₹280</td></tr>
+            <tr><td class="item-name">Mutton Biryani</td><td class="price">₹320</td></tr>
+            <tr><td class="item-name">Egg Biryani</td><td class="price">₹220</td></tr>
+            <tr><td class="item-name">Tamarind Rice</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Lemon Rice</td><td class="price">₹150</td></tr>
+        </table>
+
+        <h2>Street Food</h2>
+        <table>
+            <tr><td class="item-name">Pav Bhaji</td><td class="price">₹160</td></tr>
+            <tr><td class="item-name">Bhel Puri</td><td class="price">₹120</td></tr>
+            <tr><td class="item-name">Pani Puri (6 pcs)</td><td class="price">₹80</td></tr>
+            <tr><td class="item-name">Sev Puri</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Vada Pav</td><td class="price">₹70</td></tr>
+            <tr><td class="item-name">Dabeli</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Aloo Chaat</td><td class="price">₹100</td></tr>
+        </table>
+
+        <h2>Kids' Menu</h2>
+        <table>
+            <tr><td class="item-name">Mini Cheese Pizza</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Butter Naan with Paneer Bhurji</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Veg Fried Rice</td><td class="price">₹140</td></tr>
+            <tr><td class="item-name">Chicken Nuggets (6 pcs)</td><td class="price">₹180</td></tr>
+            <tr><td class="item-name">Pasta in White Sauce</td><td class="price">₹160</td></tr>
+            <tr><td class="item-name">Ice Cream Sundae</td><td class="price">₹100</td></tr>
+        </table>
+
+        <h2>Accompaniments</h2>
+        <table>
+            <tr><td class="item-name">Raita – Boondi</td><td class="price">₹70</td></tr>
+            <tr><td class="item-name">Raita – Cucumber</td><td class="price">₹70</td></tr>
+            <tr><td class="item-name">Pickles</td><td class="price">₹40</td></tr>
+            <tr><td class="item-name">Green Chutney</td><td class="price">₹30</td></tr>
+            <tr><td class="item-name">Onion Salad</td><td class="price">₹50</td></tr>
+            <tr><td class="item-name">Papad</td><td class="price">₹20</td></tr>
+        </table>
+
+        <h2>Desserts</h2>
+        <table>
+            <tr><td class="item-name">Gulab Jamun</td><td class="price">₹120</td></tr>
+            <tr><td class="item-name">Rasmalai</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Kheer</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Jalebi</td><td class="price">₹80</td></tr>
+            <tr><td class="item-name">Gajar Halwa</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Kulfi – Mango</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Kulfi – Pistachio</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Kulfi – Malai</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Shahi Tukda</td><td class="price">₹150</td></tr>
+            <tr><td class="item-name">Malpua</td><td class="price">₹130</td></tr>
+            <tr><td class="item-name">Phirni</td><td class="price">₹140</td></tr>
+            <tr><td class="item-name">Rasgulla</td><td class="price">₹120</td></tr>
+            <tr><td class="item-name">Fruit Custard</td><td class="price">₹110</td></tr>
+        </table>
+
+        <h2>Mocktails & Beverages</h2>
+        <table>
+            <tr><td class="item-name">Masala Chai</td><td class="price">₹40</td></tr>
+            <tr><td class="item-name">Filter Coffee</td><td class="price">₹40</td></tr>
+            <tr><td class="item-name">Lassi – Sweet</td><td class="price">₹80</td></tr>
+            <tr><td class="item-name">Lassi – Salted</td><td class="price">₹80</td></tr>
+            <tr><td class="item-name">Mango Lassi</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Nimbu Pani</td><td class="price">₹50</td></tr>
+            <tr><td class="item-name">Fresh Lime Soda</td><td class="price">₹50</td></tr>
+            <tr><td class="item-name">Buttermilk</td><td class="price">₹40</td></tr>
+            <tr><td class="item-name">Jaljeera</td><td class="price">₹60</td></tr>
+            <tr><td class="item-name">Masala Soda</td><td class="price">₹70</td></tr>
+            <tr><td class="item-name">Watermelon Cooler</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Mint Mojito</td><td class="price">₹100</td></tr>
+            <tr><td class="item-name">Rose Sharbat</td><td class="price">₹80</td></tr>
+            <tr><td class="item-name">Cold Coffee</td><td class="price">₹90</td></tr>
+            <tr><td class="item-name">Soft Drinks</td><td class="price">₹60</td></tr>
+        </table>
+
+    </div>
+
+    <footer>
+        ZAIKA Restaurant — Est. 2025
+    </footer>
+</body>
+</html>
